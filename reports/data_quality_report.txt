@@ -1,0 +1,114 @@
+======================================================================
+                         CLEANX
+              PROFESSIONAL DATA QUALITY REPORT
+======================================================================
+
+Generated On: 29-12-2026 01:21:10
+
+======================================================================
+
+1. DATASET OVERVIEW
+----------------------------------------------------------------------
+Original Rows          : 10
+Cleaned Rows           : 9
+Original Columns       : 6
+Cleaned Columns        : 6
+Original Data Cells    : 60
+Cleaned Data Cells     : 54
+
+2. DATA QUALITY SCORE
+----------------------------------------------------------------------
+Quality Metric         : Data Completeness
+Total Data Cells       : 60
+Missing Data Cells     : 3
+Valid Data Cells       : 57
+
+Calculation Formula:
+(Valid Data Cells / Total Data Cells) * 100
+
+Calculation:
+(57 / 60) * 100
+
+DATA COMPLETENESS SCORE: 95.00%
+Quality Status         : EXCELLENT
+
+Note: This score measures data completeness only. It does not independently measure accuracy, validity, uniqueness or consistency.
+
+
+3. MISSING VALUE ANALYSIS
+----------------------------------------------------------------------
+Total Missing Values: 3
+
+Column              Missing Values      Missing Percentage
+----------------------------------------------------------------------
+ID                  0                   0.00%
+Name                0                   0.00%
+Age                 1                   10.00%
+Department          0                   0.00%
+Salary              1                   10.00%
+City                1                   10.00%
+
+
+4. DUPLICATE RECORD ANALYSIS
+----------------------------------------------------------------------
+Duplicate Records Detected  : 0
+Duplicate Records Removed   : 0
+Remaining Duplicate Records : 0
+Duplicate Removal Status    : SUCCESSFUL
+
+
+5. DATA CLEANING SUMMARY
+----------------------------------------------------------------------
+Rows Before Cleaning  : 10
+Rows After Cleaning   : 9
+Rows Removed          : 1
+Record Retention Rate : 90.00%
+
+Retention Formula:
+(Cleaned Rows / Original Rows) * 100
+Calculation: (9 / 10) * 100
+
+
+6. STATISTICAL OVERVIEW
+----------------------------------------------------------------------
+              ID        Age        Salary
+count   9.000000   9.000000      9.000000
+mean    5.444444  24.111111  32666.666667
+std     3.205897   2.355549   6324.555320
+min     1.000000  21.000000  25000.000000
+25%     3.000000  23.000000  29000.000000
+50%     5.000000  23.500000  30000.000000
+75%     8.000000  25.000000  35000.000000
+max    10.000000  29.000000  45000.000000
+
+
+7. AUTOMATED DATA INSIGHTS
+----------------------------------------------------------------------
+1. Average Age: 24.11 years
+2. Average Salary: 32666.67
+3. Largest Department: IT (3 employees)
+
+
+8. FINAL SUMMARY
+----------------------------------------------------------------------
+Data Completeness Score : 95.00%
+Quality Status          : EXCELLENT
+Missing Values          : 3
+Duplicate Records       : 0
+Records Removed         : 1
+Records Remaining       : 9
+Record Retention Rate   : 90.00%
+
+Processing Status: SUCCESSFUL
+
+
+9. DATA QUALITY RECOMMENDATIONS
+----------------------------------------------------------------------
+1. Review and resolve missing data values.
+2. No duplicate records detected.
+3. Perform additional validation before production use.
+
+======================================================================
+                    END OF REPORT
+              CLEANX DATA QUALITY SYSTEM
+======================================================================

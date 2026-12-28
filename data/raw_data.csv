@@ -1,0 +1,11 @@
+ID,Name,Age,Department,Salary,City
+1,Shoaib,21,IT,25000,Bijapur
+2,Ahmed,24,HR,30000,Bangalore
+3,Fatima,22,IT,28000,Mysore
+4,Rahul,,Finance,35000,Bangalore
+5,Ayesha,23,HR,,Bijapur
+6,Shoaib,21,IT,25000,Bijapur
+7,John,29,Finance,45000,Mumbai
+8,  Ali  ,26,IT,32000,Bangalore
+9,Sara,25,HR,29000,
+10,David,abc,Finance,40000,Mumbai
