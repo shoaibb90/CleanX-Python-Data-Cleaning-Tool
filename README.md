@@ -1,8 +1,8 @@
-\# CLEANX
+# CLEANX
 
 
 
-\### Intelligent Data Cleaning \& Quality Analysis System
+### Intelligent Data Cleaning & Quality Analysis System
 
 
 
@@ -10,33 +10,33 @@ CleanX is a Python-based data cleaning and quality analysis tool designed to pro
 
 
 
-\## Features
+## Features
 
 
 
-\- Automated CSV dataset loading
+- Automated CSV dataset loading
 
-\- Data quality inspection
+- Data quality inspection
 
-\- Missing value detection and handling
+- Missing value detection and handling
 
-\- Duplicate record identification and removal
+- Duplicate record identification and removal
 
-\- Data cleaning and preprocessing
+- Data cleaning and preprocessing
 
-\- Statistical analysis using Pandas and NumPy
+- Statistical analysis using Pandas and NumPy
 
-\- Automated data insights
+- Automated data insights
 
-\- Data visualisation using Matplotlib
+- Data visualisation using Matplotlib
 
-\- Automated data quality report generation
+- Automated data quality report generation
 
-\- Automated testing using Pytest
+- Automated testing using Pytest
 
 
 
-\## Technology Stack
+## Technology Stack
 
 
 
@@ -56,7 +56,7 @@ CleanX is a Python-based data cleaning and quality analysis tool designed to pro
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -90,23 +90,23 @@ CleanX/
 
 
 
-\## Installation
+## Installation
 
 
 
-\### 1. Clone repository
+### 1. Clone repository
 
 
 
 ```bash
 
-git clone https://github.com/YOUR\_USERNAME/CleanX-Python-Data-Cleaning-Tool.git
+git clone https://github.com/YOUR_USERNAME/CleanX-Python-Data-Cleaning-Tool.git
 
 ```
 
 
 
-\### 2. Navigate into project
+### 2. Navigate into project
 
 
 
@@ -118,7 +118,7 @@ cd CleanX-Python-Data-Cleaning-Tool
 
 
 
-\### 3. Create virtual environment
+### 3. Create virtual environment
 
 
 
@@ -130,7 +130,7 @@ python -m venv .venv
 
 
 
-\### 4. Activate environment
+### 4. Activate environment
 
 
 
@@ -142,7 +142,7 @@ python -m venv .venv
 
 
 
-\### 5. Install dependencies
+### 5. Install dependencies
 
 
 
@@ -154,7 +154,7 @@ pip install -r requirements.txt
 
 
 
-\### 6. Run CleanX
+### 6. Run CleanX
 
 
 
@@ -166,7 +166,7 @@ python main.py
 
 
 
-\## Running Tests
+## Running Tests
 
 
 
@@ -178,83 +178,83 @@ python -m pytest tests/ -v
 
 
 
-\## Visualisations
+## Visualisations
 
 
 
-\### Department Distribution
+### Department Distribution
 
 
 
-!\[Department Distribution](screenshots/department\_chart.png)
+!\[Department Distribution](screenshots/department_chart.png)
 
 
 
-\### Salary Distribution
+### Salary Distribution
 
 
 
-!\[Salary Distribution](screenshots/salary\_distribution.png)
+!\[Salary Distribution](screenshots/salary_distribution.png)
 
 
 
-\### Age Distribution
+### Age Distribution
 
 
 
-!\[Age Distribution](screenshots/age\_distribution.png)
+!\[Age Distribution](screenshots/age_distribution.png)
 
 
 
-\## Generated Outputs
+## Generated Outputs
 
 
 
-\- Cleaned CSV dataset
+- Cleaned CSV dataset
 
-\- Automated data quality report
+- Automated data quality report
 
-\- Statistical summaries
+- Statistical summaries
 
-\- Data insights
+- Data insights
 
-\- Data visualisations
-
-
-
-\## Future Improvements
+- Data visualisations
 
 
 
-\- Interactive web dashboard
-
-\- Excel dataset support
-
-\- Advanced anomaly detection
-
-\- Machine learning-based data quality predictions
-
-\- Interactive visualisations
+## Future Improvements
 
 
 
-\## Project Information
+- Interactive web dashboard
+
+- Excel dataset support
+
+- Advanced anomaly detection
+
+- Machine learning-based data quality predictions
+
+- Interactive visualisations
 
 
 
-\- Project: CleanX
-
-\- Version: 1.0.0
-
-\- Language: Python
-
-\- Category: Data Analysis and Data Engineering
-
-\- Status: Completed
+## Project Information
 
 
 
-\## Author
+- Project: CleanX
+
+- Version: 1.0.0
+
+- Language: Python
+
+- Category: Data Analysis and Data Engineering
+
+- Status: Completed
+
+
+
+## Author
 
 
 
@@ -262,7 +262,7 @@ Developed as a Python data analysis project.
 
 
 
-\---
+---
 
 
 

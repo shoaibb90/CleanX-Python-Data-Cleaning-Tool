@@ -1,4 +1,4 @@
-# Virtual environment
+﻿# Virtual environments
 .venv/
 venv/
 env/
@@ -24,3 +24,18 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Uploaded datasets
+uploads/*
+!uploads/.gitkeep
+
+# Exported datasets
+exports/*
+!exports/.gitkeep
+
+# Flask instance
+instance/
+
+# Testing and coverage
+.coverage
+htmlcov/
